@@ -31,3 +31,13 @@ Mediante archivos LDIF (en `files/ldif/`) se crean las unidades organizativas `U
 ![Creación de las unidades organizativas](img/03-unidades-organizativas.png)
 
 ![Creación del grupo webusers](img/04-grupos.png)
+
+## 4. Alta de usuarios y autenticación
+
+Se genera el hash de la contraseña con `slappasswd`, se crea el usuario `jdoe` y se comprueba el LDAP Bind con `ldapwhoami`, tanto con la contraseña correcta como con una errónea.
+
+![Generación del hash](img/05-slappasswd.png)
+
+![Alta del usuario](img/06-usuario.png)
+
+![Prueba de autenticación](img/07-ldapwhoami.png)
