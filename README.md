@@ -41,3 +41,13 @@ Se genera el hash de la contraseña con `slappasswd`, se crea el usuario `jdoe` 
 ![Alta del usuario](img/06-usuario.png)
 
 ![Prueba de autenticación](img/07-ldapwhoami.png)
+
+## 5. Integración de Apache con LDAP
+
+### Cuenta de consulta
+
+Se crea la cuenta `ldap-reader`, distinta del administrador, para que Apache pueda buscar usuarios y leer el grupo `webusers`.
+
+![Alta de ldap-reader](img/08-ldap-reader.png)
+
+![Consultas con ldap-reader](img/09-consultas-reader.png)
