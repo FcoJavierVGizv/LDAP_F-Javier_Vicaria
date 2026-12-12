@@ -23,3 +23,11 @@ Se definen tres máquinas Debian Bookworm (dns, negocio y ldap) en el `Vagrantfi
 En la máquina `ldap` se instalan `slapd` y `ldap-utils`, y con `dpkg-reconfigure slapd` se configura el dominio `javier.test` (base `dc=javier,dc=test`).
 
 ![Estructura base del directorio](img/02-ldapsearch-base.png)
+
+## 3. Estructura del árbol de directorio (DIT)
+
+Mediante archivos LDIF (en `files/ldif/`) se crean las unidades organizativas `Usuarios` y `Grupos`, y el grupo `webusers`, al que pertenecerá el usuario `jdoe`.
+
+![Creación de las unidades organizativas](img/03-unidades-organizativas.png)
+
+![Creación del grupo webusers](img/04-grupos.png)
