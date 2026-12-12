@@ -51,3 +51,9 @@ Se crea la cuenta `ldap-reader`, distinta del administrador, para que Apache pue
 ![Alta de ldap-reader](img/08-ldap-reader.png)
 
 ![Consultas con ldap-reader](img/09-consultas-reader.png)
+
+### Configuración de Apache
+
+En `negocio` se crea el recurso `/privado` y la configuración `ldap-auth.conf`, que autentica contra LDAP y solo permite el acceso a los miembros de `webusers`. Ese archivo no se incluye en el repositorio porque contiene una contraseña.
+
+![Activación de la configuración](img/10-apache-configtest.png)
